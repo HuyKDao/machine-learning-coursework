@@ -7,6 +7,7 @@ Write-ups of the homework sets I completed in **CS 189: Introduction to Machine 
 | # | Topic | Focus | Key tools |
 |---|---|---|---|
 | 1 | [Support Vector Machines for Digit & Spam Classification](01-svm-digit-and-spam-classification/) | Learning curves, tuning C, k-fold cross-validation, spam features | scikit-learn, NumPy |
+| 3 | [Gaussian Classifiers: LDA & QDA](03-gaussian-classifiers-lda-and-qda/) | LDA and QDA from scratch on MNIST and spam | NumPy, SciPy, Matplotlib |
 | 4 | [Logistic Regression from Scratch & Decision Theory](04-logistic-regression-and-decision-theory/) | GD, SGD and Newton's method; asymmetric-loss decisions | NumPy, Matplotlib |
 
 ## Skills and tools
